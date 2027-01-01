@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-en">
 <head>
 <meta charset="UTF-8">
-<title>我的破站</title>
+<title>lol</title>
 <style>
   body {
     margin: 12px;
@@ -16,7 +16,7 @@
   a:visited { color: #800080; }
   a:hover { background: #ffff00; color: #ff0000; }
 
-  /* 顶部放乱飘东西的按钮 */
+  /* 乱飘图图的按钮 */
   .top-btn-bar {
     background: #ffffff;
     border: 2px solid #000000;
@@ -37,7 +37,7 @@
   }
   .top-btn-bar button:active { border-style: inset; }
 
-  /* 故意乱来、不居中的头部 */
+  /* 头 */
   .top-mess {
     margin-left: 6px;
     margin-bottom: 14px;
@@ -63,7 +63,7 @@
     display: inline-block;
   }
 
-  /* 最原始的表格两栏，故意不对齐 */
+  /* 表格两栏 */
   table.layout {
     border-collapse: separate;
     border-spacing: 12px 6px;
@@ -109,7 +109,7 @@
     border: 1px solid #000;
   }
 
-  /* 居中偏左位置的超链接图片 */
+  /* 超链接图片 */
   .img-link-wrap {
     margin: 2px 0 18px 28px;
   }
@@ -177,7 +177,7 @@
     line-height: 1.5;
   }
 
-  /* 乱飘的无意义动图（故意没法关掉，pointer-events:none 防止挡住点链接） */
+  /* 乱飘的无意义动图） */
   .floater {
     position: fixed;
     z-index: 999;
@@ -200,13 +200,13 @@
 
   <!-- 顶部：放乱飘东西的按钮（放出去就关不掉） -->
   <div class="top-btn-bar">
-    <button onclick="spawnFloater()">再放一只乱飘的东西</button>
+    <button onclick="spawnFloater()">unleashing some evil</button>
   </div>
 
   <!-- 头部 -->
   <div class="top-mess">
     <img src="data:image/gif;base64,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" alt="eye" style="vertical-align:middle;border:2px solid #000;">
-    <span class="site-title">我的破站</span>
+    <span class="site-title"></span>
     <img src="data:image/gif;base64,R0lGODlhSABAAIEAAP//////AAAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQAIAAAACwAAAAASABAAAAI/wADCBxIsKDBgwgTKlzIsKHDhxAjSpxIsaLFixgJCsjocCNHjR4/IhQQUqQAACVFDjyZMuNJAChVaoQZ0yTNmipfwmx5UefOnDdxcvT5c2hQoS6PIqVItKhRpUsjNqXJkylUpxKnUv2odWvWq1h7gg3LsKvXpGNrklzLlqRAs2fFpm1Lty5cshPN1h2792pVqVDbplUqmDDam2wHz1179C9EoowVK44c1ypVypIHJ678tXDmz4IdN3QbgOTn0zs9ksZoGjXq1S7vnt4cFLbF1q4De0YsumNXzJr78mb9m3ZwuoR7KwR+eTdf4byVjyzuHKxd3RVxN0YumXtyptq3M6hfHL62bd/kcwfPK1v9ZJ4h4bd3v/ht25V259O3zvbh9f3H9ZeVT/q5R6B0BZUHIGgIglTggs2BR1VmkFF4GXjV+YXbeLoJWFZ+r3lHIV3LHaTgew9eiN9a/qW4U27nrdQihN01uJyLMNq40Ik0piYTjxDGGFuP5snkIJEsGnlkkEL+yCGDTSqZIXlRKrmiccndZ+Vj+eW3ZU9dfinmmGSWaeaZaKZZZkAAIfkEASAAAwAsAAAAAEgAQACB/////wCAAAAAAAAACP8AAQgcSLCgwYMIEypcyLChw4cQI0qcSLGixYsYCQ7I6HAjR40ePyIcEFIkyZIiB55MCeAkSZYqXaZ0+ZIlTZQYb+K8qHNmT446d1oMKjQiUZNEi3ZM+jFpzYlOlRqNCpUq0KhSDWLN+nCrR6cCvV71SnZrxrJorfJMy/bn2rZwnw6NGzcnXbpv77ZdG1av2ZZcG/oli3Sw2LOGyyJOfHguY8IVH6eNLFkxxcqWJWJGW3VzY4ieIRcMuTP04ZsxTdddqlot6LgCYsfGq7mt7Nuz99ZOKzuAb9+yde8m2/v37+CcO5eNbbx57swL7zJv7lwAXIWliQugXh06za5ep3NVB27982jwW8WPf451bFT13NmDbZp++/ry7X2+h08e/3ybWBV3nHxHwdTXfrgRGJSBIAV4m3kMSsbgSINNGB1tFgqWXIbKucXhhyCGKOKIJJZookQBAQA7" alt="cat" style="vertical-align:middle;border:2px solid #000;">
     <img src="data:image/gif;base64,R0lGODlhMAAwAIEAAP////8A/wAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQADgAAACwAAAAAMAAwAAAI2gAFCBxIsKDBgwgTKlzIsKHDhxAjSpxIkSGAihgHAriYEePGjhUBBOAIMqLIkSVNBlhJMmXDkygzfnwIM6bMjS0R1rTpceXInAR38uzpE6dBoUBD+iw6U+hQokuZRi3q0unUqEmhXr2aVevWpTNTWv36s6vEsWTLgkSbVq3Stm2NTmQLl6nKul9xmk1Id6ter3HlysT7syrhp4MJ7707daNfsY2bci25M6xAp4sdnhRcEOlazjqxdrRsEaxLzaZPv6SqejXi1gdFZoYtG7bm2bZx297Nu7fviQEBACH5BAEOAAMALAQABAAqACkAgf///wD//wAAAAAAAAj/AAcIHEiwoMGCAg4qXMjQoICEDSNKHPiQIICJAi9iHPAQ4gAAGieCDNmwY8KRGzMGIKnQpAAAAVam/BgTJEOTA2LKlFhRZc2WHWHqZHkzqM6dBE0K/YkR59GVIYMuZdrU6FOND6cOnWn1KketW1MqfTqULFWxWc2qPYsW7Fq2bd+SJboxrdyhHWdSfHm3pkuPdd2qBfkXcMOLfa8CKGzYoODEixkrfJwYqsvJlCvHjJhZ81C6ND1XtjkQpGi5I1NrBPtR9eOLrhe6vlj4deOqjN1G1suxcGmzu/X+dTy3J1rjxK8in7h88tHIt3kn99tc+vSVea0fpl5du8Wf2b3LEZYZXvxBmFijm8+YdL1s3gEBACH5BAEOAAMALAMABQAqACgAgf//////AAAAAAAAAAj/AAcIHEhQIICCCBMqXIgQwEGGCQVALChxIIAADycKFFBR4wCOFS9i1AjSI8GSIkcyBNnRIcmSAWKqjMhygMOME0GmnEmxpkicEHXKjAn0o84BMouuFDo0I0uHQ3m+FLCTqFGqVaVOzRrgI9SoWj1y5IoRbFKTPcmatYr2JNW1a5WifQsXrFy0au22Lfi1btS7EPv6bcqxreDBf0tOPIzYrmKFjBubBVCTb2TJkys3dJlXMmXNPbHexJyYZcerpsderotacerXSEmHfX3aYNyDcAEz5PrZ5s2quhdm7W15dPCEwB9Ddmm4dO29wgkXhq5x5+fn1JEnBZ0dssyr3RcTFeUeXvtB5eWRP0Sf3vJA7O0tnoQeEAAh+QQBDgADACwDAAMAKAAqAIH/////AAAAAAAAAAAI/wAHCBxIsOAAAAYTKly4EABChhAjChjoMKLFhQImHgzw8KJHgRknAuD4sWRIASNJlrx4ckCAlx0hZvR4MqVKhiE/hrQJE2NLmhl59ix4cqZJlC+T3hxQNOfBihKRKu3ZFOXTkTFxSp3KNKhDh1OzahWa9OtUpWLHnl17Ni1EsGzjui34FW5cuQ3r3t1bNqFZvoCHKrQbGG9EwoWVAv2bmKNRn0URAwbwmGjVnWTvUq5s8LLXwps1Rq0J+qdOl6U5X8ws17THzJJhuj68dnPs0KJph3WKuKtT3WV/CyT8UHjD3aqfCn6N1jhdrCVt4j48d/BL37nffsRadKVF6LO9WxIvnlz884HlzROMmV59wuwlAwIAOw==" alt="star" style="vertical-align:middle;">
     <br>
